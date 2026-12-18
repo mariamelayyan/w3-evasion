@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  <script type="module" crossorigin src="./assets/main-59T5K1Wy.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-DCbNcD4I.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="navbar bg-base-100 shadow-sm">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+            </svg>
+          </div>
+          <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+            <li><a href="./index.html">Accueil</a></li>
+            <li><a href="./jeu.html">Jeu</a></li>
+            <li class="bg-accent"><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <img src="./assets/logo-BYy1hA0U.svg" alt="Logo" class="h-15 w-auto m-2" />
+
+      </div>
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html">Jeu</a></li>
+          <li class="bg-accent"><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navbar-end gap-5">
+        <label class="toggle text-base-content">
+          <input type="checkbox" value="dark" class="theme-controller" />
+
+          <svg aria-label="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </g>
+          </svg>
+
+          <svg aria-label="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none" stroke="currentColor">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </g>
+          </svg>
+
+        </label>
+        <button class="btn btn-circle" id="bouton-son" aria-label="Activer la musique">
+          <span class="icon-volume-off"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="px-4 py-12">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold font-titre text-center py-8">Contact</h1>
+      <form id="formulaire-contact" class="max-w-md mx-auto flex flex-col gap-4 ">
+        <fieldset class="fieldset gap-4">
+          <label class="floating-label">
+            <span>Courriel</span>
+            <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+          </label>
+
+          <label class="floating-label">
+            <span>Sujet</span>
+            <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+          </label>
+
+          <label class="floating-label">
+            <span>Message</span>
+            <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+          </label>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary text-sm md:text-base lg:text-lg">Envoyer</button>
+        <div id="retour-envoi" role="alert"></div>
+
+      </form>
+
+    </section>
+  </main>
+
+  <footer>
+    <p class="text-center text-xs md:text-sm p-8">
+      Projet étudiant réalisé par Mariam Elayyan. <br>
+      Techniques d'intégration multimédia, Collège Montmorency. <br>
+      Non affilié aux titulaires des droits.
+    </p>
+  </footer>
+
+</body>
+
+</html>
